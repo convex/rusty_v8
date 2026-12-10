@@ -13,10 +13,10 @@ jobs:
     if: github.repository == 'denoland/rusty_v8'
     steps:
       - name: Clone repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
       - name: Fetch origin/main
         run: git fetch origin main
-      - uses: denoland/setup-deno@main
+      - uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # main
         with:
           deno-version: v1.x
       - name: Setup Git user
